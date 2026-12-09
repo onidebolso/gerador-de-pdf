@@ -33,6 +33,6 @@ Abra no navegador o endereço local mostrado pelo Vite. Edite título, autor, da
 - `src/ReportDocument.jsx`: estrutura e estilos do PDF.
 - `src/styles.css`: estilos da interface web.
 
-## Lunk dos Slides
+## Link dos Slides
 https://canva.link/8zgt7p3m5c50x6m
 
